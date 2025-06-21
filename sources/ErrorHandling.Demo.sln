@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Ports", "Ports", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Adapters", "Adapters", "{784C507C-E943-4DE0-A3A0-0D103E370A45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo", "ErrorHandling.Demo\ErrorHandling.Demo.csproj", "{922CB6F3-30F7-881B-A780-3C84285D4A56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo.Application", "ErrorHandling.Demo.Business\ErrorHandling.Demo.Application.csproj", "{61FCBCB3-35EC-B1D7-EEBE-CE5D13488AD6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo.Adapters.DataAccess", "ErrorHandling.Demo.Adapters.DataAccess\ErrorHandling.Demo.Adapters.DataAccess.csproj", "{DF154487-65AF-7453-C7E1-A907D7DCD32A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo.Domain", "ErrorHandling.Demo.Domain\ErrorHandling.Demo.Domain.csproj", "{B98FA329-DF52-D662-C82F-8ADD9C910951}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo.Ports.DataAccess", "ErrorHandling.Demo.Ports.DataAccess\ErrorHandling.Demo.Ports.DataAccess.csproj", "{B62CE76A-B525-EBCE-CA80-830050421268}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo.Presentation", "ErrorHandling.Demo.Presentation\ErrorHandling.Demo.Presentation.csproj", "{17FCE6D1-9A72-F2E6-F47C-69DC2E8FF0BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{922CB6F3-30F7-881B-A780-3C84285D4A56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{922CB6F3-30F7-881B-A780-3C84285D4A56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{922CB6F3-30F7-881B-A780-3C84285D4A56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{922CB6F3-30F7-881B-A780-3C84285D4A56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61FCBCB3-35EC-B1D7-EEBE-CE5D13488AD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61FCBCB3-35EC-B1D7-EEBE-CE5D13488AD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61FCBCB3-35EC-B1D7-EEBE-CE5D13488AD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61FCBCB3-35EC-B1D7-EEBE-CE5D13488AD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF154487-65AF-7453-C7E1-A907D7DCD32A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF154487-65AF-7453-C7E1-A907D7DCD32A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF154487-65AF-7453-C7E1-A907D7DCD32A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF154487-65AF-7453-C7E1-A907D7DCD32A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B98FA329-DF52-D662-C82F-8ADD9C910951}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B98FA329-DF52-D662-C82F-8ADD9C910951}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B98FA329-DF52-D662-C82F-8ADD9C910951}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B98FA329-DF52-D662-C82F-8ADD9C910951}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B62CE76A-B525-EBCE-CA80-830050421268}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B62CE76A-B525-EBCE-CA80-830050421268}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B62CE76A-B525-EBCE-CA80-830050421268}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B62CE76A-B525-EBCE-CA80-830050421268}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17FCE6D1-9A72-F2E6-F47C-69DC2E8FF0BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17FCE6D1-9A72-F2E6-F47C-69DC2E8FF0BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17FCE6D1-9A72-F2E6-F47C-69DC2E8FF0BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17FCE6D1-9A72-F2E6-F47C-69DC2E8FF0BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DF154487-65AF-7453-C7E1-A907D7DCD32A} = {784C507C-E943-4DE0-A3A0-0D103E370A45}
+		{B62CE76A-B525-EBCE-CA80-830050421268} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9608A2F1-BB7C-411F-9519-F8EFB3F4F8F9}
+	EndGlobalSection
+EndGlobal

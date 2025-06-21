@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="MediatR" Version="12.5.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\ErrorHandling.Demo.Adapters.DataAccess\ErrorHandling.Demo.Adapters.DataAccess.csproj" PrivateAssets="All" />
+        <ProjectReference Include="..\ErrorHandling.Demo.Domain\ErrorHandling.Demo.Domain.csproj" PrivateAssets="All" />
+        <ProjectReference Include="..\ErrorHandling.Demo.Ports.DataAccess\ErrorHandling.Demo.Ports.DataAccess.csproj" PrivateAssets="All" />
+    </ItemGroup>
+
+</Project>

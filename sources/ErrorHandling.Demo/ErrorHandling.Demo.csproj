@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="DustInTheWind.AspNetCore.ErrorHandling" Version="1.0.1" />
+        <PackageReference Include="MediatR" Version="12.5.0" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\ErrorHandling.Demo.Business\ErrorHandling.Demo.Application.csproj" PrivateAssets="All" />
+        <ProjectReference Include="..\ErrorHandling.Demo.Adapters.DataAccess\ErrorHandling.Demo.Adapters.DataAccess.csproj" PrivateAssets="All" />
+        <ProjectReference Include="..\ErrorHandling.Demo.Ports.DataAccess\ErrorHandling.Demo.Ports.DataAccess.csproj" PrivateAssets="All" />
+        <ProjectReference Include="..\ErrorHandling.Demo.Presentation\ErrorHandling.Demo.Presentation.csproj" PrivateAssets="All" />
+    </ItemGroup>
+
+</Project>
