@@ -23,7 +23,6 @@ public class CreateCustomerUseCase : IRequestHandler<CreateCustomerRequest, Crea
 
         await unitOfWork.CustomerRepository.Add(customer);
 
-        throw new Exception("alez");
         await unitOfWork.SaveChanges();
 
         return new CreateCustomerResponse
