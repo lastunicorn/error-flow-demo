@@ -9,7 +9,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Adapters", "Adapters", "{78
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo", "ErrorHandling.Demo\ErrorHandling.Demo.csproj", "{922CB6F3-30F7-881B-A780-3C84285D4A56}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo.Application", "ErrorHandling.Demo.Business\ErrorHandling.Demo.Application.csproj", "{61FCBCB3-35EC-B1D7-EEBE-CE5D13488AD6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo.Application", "ErrorHandling.Demo.Application\ErrorHandling.Demo.Application.csproj", "{61FCBCB3-35EC-B1D7-EEBE-CE5D13488AD6}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandling.Demo.Adapters.DataAccess", "ErrorHandling.Demo.Adapters.DataAccess\ErrorHandling.Demo.Adapters.DataAccess.csproj", "{DF154487-65AF-7453-C7E1-A907D7DCD32A}"
 EndProject

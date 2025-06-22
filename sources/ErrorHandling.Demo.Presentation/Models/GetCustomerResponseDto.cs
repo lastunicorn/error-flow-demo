@@ -1,6 +1,6 @@
-﻿using ErrorHandling.Demo.Application.PresentCustomer;
+﻿using DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
 
-namespace ErrorHandling.Demo.Presentation.Models;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.Models;
 
 public class GetCustomerResponseDto
 {

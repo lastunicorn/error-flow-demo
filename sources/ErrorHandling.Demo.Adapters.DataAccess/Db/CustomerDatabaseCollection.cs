@@ -1,7 +1,7 @@
-using ErrorHandling.Demo.Domain;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Domain;
 using System.Collections.ObjectModel;
 
-namespace ErrorHandling.Demo.Adapters.DataAccess;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Adapters.DataAccess.Db;
 
 internal class CustomerDatabaseCollection : Collection<Customer>
 {
@@ -17,7 +17,7 @@ internal class CustomerDatabaseCollection : Collection<Customer>
             Items.Add(customer);
     }
 
-    private IEnumerable<Customer> GenerateInitialData()
+    private static IEnumerable<Customer> GenerateInitialData()
     {
         yield return new Customer
         {

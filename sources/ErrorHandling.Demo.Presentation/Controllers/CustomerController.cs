@@ -1,10 +1,10 @@
-using ErrorHandling.Demo.Application.CreateCustomer;
-using ErrorHandling.Demo.Application.PresentCustomer;
-using ErrorHandling.Demo.Presentation.Models;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.CreateCustomer;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.Models;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
-namespace ErrorHandling.Demo.Presentation.Controllers;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

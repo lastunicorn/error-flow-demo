@@ -1,6 +1,4 @@
-using ErrorHandling.Demo.Domain;
-
-namespace ErrorHandling.Demo.Ports.DataAccess;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Ports.DataAccess;
 
 public interface IUnitOfWork
 {

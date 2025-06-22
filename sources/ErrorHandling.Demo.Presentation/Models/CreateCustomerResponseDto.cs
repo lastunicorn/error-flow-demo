@@ -1,4 +1,4 @@
-﻿namespace ErrorHandling.Demo.Presentation.Models;
+﻿namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.Models;
 
 public class CreateCustomerResponseDto
 {

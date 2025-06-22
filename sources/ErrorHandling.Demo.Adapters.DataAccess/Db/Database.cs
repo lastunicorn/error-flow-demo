@@ -1,4 +1,4 @@
-namespace ErrorHandling.Demo.Adapters.DataAccess;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Adapters.DataAccess.Db;
 
 internal class Database
 {

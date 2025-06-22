@@ -1,4 +1,4 @@
-﻿namespace ErrorHandling.Demo.Application.PresentCustomer;
+﻿namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
 
 [Serializable]
 public class CustomerNotFoundException : Exception

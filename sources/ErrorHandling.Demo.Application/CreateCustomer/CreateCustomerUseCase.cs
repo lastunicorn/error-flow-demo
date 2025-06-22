@@ -1,8 +1,8 @@
-﻿using ErrorHandling.Demo.Domain;
-using ErrorHandling.Demo.Ports.DataAccess;
+﻿using DustInTheWind.AspNetCore.ErrorHandling.Demo.Domain;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Ports.DataAccess;
 using MediatR;
 
-namespace ErrorHandling.Demo.Application.CreateCustomer;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.CreateCustomer;
 
 public class CreateCustomerUseCase : IRequestHandler<CreateCustomerRequest, CreateCustomerResponse>
 {

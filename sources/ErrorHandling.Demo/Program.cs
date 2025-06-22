@@ -1,11 +1,13 @@
-using DustInTheWind.AspNetCore.ErrorHandling;
-using ErrorHandling.Demo.Adapters.DataAccess;
-using ErrorHandling.Demo.Application.PresentCustomer;
-using ErrorHandling.Demo.Ports.DataAccess;
-using ErrorHandling.Demo.Presentation.Controllers;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Adapters.DataAccess;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Ports.DataAccess;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.Controllers;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.ErrorHandlers;
+using DustInTheWind.ErrorHandling.AspNetCore;
+using DustInTheWind.ErrorHandling.AspNetCore.DependencyInjection;
 using System.Reflection;
 
-namespace ErrorHandling.Demo;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo;
 
 public class Program
 {
@@ -22,7 +24,12 @@ public class Program
         builder.Services.AddEndpointsApiExplorer();
         builder.Services.AddSwaggerGen();
 
-        builder.Services.AddErrorResults(presentationAssembly);
+        builder.Services.AddErrorHandling(configuration =>
+        {
+            configuration
+                .AddErrorHandlersFromAssembly(presentationAssembly)
+                .AddDefaultErrorHandler(typeof(DefaultErrorHandler));
+        });
 
         builder.Services.AddMediatR(configuration =>
         {
@@ -34,7 +41,7 @@ public class Program
 
         var app = builder.Build();
 
-        app.UseExceptionHandlers();
+        app.UseErrorHandlers();
 
         // Configure the HTTP request pipeline.
         if (app.Environment.IsDevelopment())

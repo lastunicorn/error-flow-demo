@@ -1,4 +1,4 @@
-﻿namespace ErrorHandling.Demo.Application.PresentCustomer;
+﻿namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
 
 public class PresentCustomerResponse
 {

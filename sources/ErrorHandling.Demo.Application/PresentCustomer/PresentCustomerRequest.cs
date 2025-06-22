@@ -1,6 +1,6 @@
 ﻿using MediatR;
 
-namespace ErrorHandling.Demo.Application.PresentCustomer;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
 
 public class PresentCustomerRequest : IRequest<PresentCustomerResponse>
 {

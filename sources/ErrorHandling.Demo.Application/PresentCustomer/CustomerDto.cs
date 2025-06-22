@@ -1,6 +1,6 @@
-﻿using ErrorHandling.Demo.Domain;
+﻿using DustInTheWind.AspNetCore.ErrorHandling.Demo.Domain;
 
-namespace ErrorHandling.Demo.Application.PresentCustomer;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
 
 public class CustomerDto
 {

@@ -1,4 +1,4 @@
-namespace ErrorHandling.Demo.Domain;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Domain;
 
 public class Customer
 {

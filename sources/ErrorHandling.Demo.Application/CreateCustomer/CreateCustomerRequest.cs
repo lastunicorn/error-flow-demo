@@ -1,6 +1,6 @@
 ﻿using MediatR;
 
-namespace ErrorHandling.Demo.Application.CreateCustomer;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.CreateCustomer;
 
 public class CreateCustomerRequest : IRequest<CreateCustomerResponse>
 {

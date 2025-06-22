@@ -1,6 +1,7 @@
-using ErrorHandling.Demo.Ports.DataAccess;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Adapters.DataAccess.Db;
+using DustInTheWind.AspNetCore.ErrorHandling.Demo.Ports.DataAccess;
 
-namespace ErrorHandling.Demo.Adapters.DataAccess;
+namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Adapters.DataAccess;
 
 public class UnitOfWork : IUnitOfWork
 {
