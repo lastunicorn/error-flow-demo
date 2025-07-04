@@ -3,8 +3,8 @@ using DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
 using DustInTheWind.AspNetCore.ErrorHandling.Demo.Ports.DataAccess;
 using DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.Controllers;
 using DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.ErrorHandlers;
-using DustInTheWind.ErrorHandling.AspNetCore;
-using DustInTheWind.ErrorHandling.AspNetCore.DependencyInjection;
+using DustInTheWind.ErrorFlow.AspNetCore;
+using DustInTheWind.ErrorFlow.AspNetCore.DependencyInjection;
 using System.Reflection;
 
 namespace DustInTheWind.AspNetCore.ErrorHandling.Demo;
@@ -24,7 +24,7 @@ public class Program
         builder.Services.AddEndpointsApiExplorer();
         builder.Services.AddSwaggerGen();
 
-        builder.Services.AddErrorHandling(configuration =>
+        builder.Services.AddErrorFlow(configuration =>
         {
             configuration
                 .AddErrorHandlersFromAssembly(presentationAssembly)
@@ -41,7 +41,7 @@ public class Program
 
         var app = builder.Build();
 
-        app.UseErrorHandlers();
+        app.UseErrorFlow();
 
         // Configure the HTTP request pipeline.
         if (app.Environment.IsDevelopment())

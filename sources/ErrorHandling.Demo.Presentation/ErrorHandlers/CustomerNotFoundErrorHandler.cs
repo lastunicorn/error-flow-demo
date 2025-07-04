@@ -1,6 +1,6 @@
 ﻿using DustInTheWind.AspNetCore.ErrorHandling.Demo.Application.PresentCustomer;
 using DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.Models;
-using DustInTheWind.ErrorHandling.AspNetCore;
+using DustInTheWind.ErrorFlow.AspNetCore;
 using System.Net;
 
 namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.ErrorHandlers;
