@@ -5,7 +5,7 @@ using System.Net;
 
 namespace DustInTheWind.AspNetCore.ErrorHandling.Demo.Presentation.ErrorHandlers;
 
-public class CustomerNotFoundErrorHandler : JsonErrorHandler<CustomerNotFoundException, ErrorResponseDto>
+public class CustomerNotFoundErrorHandler : ErrorHandler<CustomerNotFoundException, ErrorResponseDto>
 {
     protected override HttpStatusCode HttpStatusCode => HttpStatusCode.NotFound;
 

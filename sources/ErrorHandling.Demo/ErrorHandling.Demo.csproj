@@ -8,9 +8,9 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="DustInTheWind.ErrorFlow.AspNetCore" Version="1.1.5" />
+        <PackageReference Include="DustInTheWind.ErrorFlow.AspNetCore" Version="1.2.0" />
         <PackageReference Include="MediatR" Version="13.0.0" />
-        <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.1" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.3" />
     </ItemGroup>
 
     <ItemGroup>
